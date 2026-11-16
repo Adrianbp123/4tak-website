@@ -20,6 +20,7 @@
   },
   "homepage": "https://github.com/Adrianbp123/4tak-website#readme",
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.5",
     "astro": "^7.3.8"
   },
   "devDependencies": {
